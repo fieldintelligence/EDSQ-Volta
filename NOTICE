@@ -1,0 +1,9 @@
+EDSQ-Volta
+Copyright 2026 VirtualV Holding B.V. and contributors
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+This project ports concepts from 1CatAI/1Cat-vLLM-Gaudi (Apache-2.0),
+which itself descends from vllm-project/vllm-gaudi and vllm-project/vllm.
+The full license text is distributed with release artifacts; upstream:
+https://github.com/1CatAI/1Cat-vLLM-Gaudi/blob/main/LICENSE
